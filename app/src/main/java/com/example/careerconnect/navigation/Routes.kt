@@ -1,0 +1,17 @@
+package com.example.careerconnect.navigation
+
+const val ROUTE_REGISTER="register"
+const val ROUTE_SPLASH="splash"
+const val ROUTE_HOME="home"
+const val ROUTE_LOGIN="login"
+const val ROUTE_JOBS="jobs"
+const val ROUTE_JOBDETAILS="jobdetails/{jobId}"
+const val ROUTE_APPLICATIONS="applications"
+const val ROUTE_PROFILE="profile"
+const val ROUTE_POST_JOB="post_job"
+const val ROUTE_EDIT_JOB="edit_job/{jobId}"
+const val ROUTE_VIEW_APPLICANTS="view_applicants/{jobId}"
+const val ROUTE_EMPLOYER_DASHBOARD="employer_dashboard"
+const val ROUTE_APPLY_FORM="apply_form/{jobId}"
+const val ROUTE_EMPLOYER_PROFILE="employer_profile"
+const val ROUTE_EDIT_PROFILE="edit_profile"
